@@ -3,15 +3,21 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.9.9",
-    "published":  "2026-11-21",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.9.9/Jamily-Reunion-2.9.9-Setup.exe",
-    "sha256":  "05f33cbc0d94beaa29f124f055367a8b2ff6bbbf415087df41c8044f123972db",
+    "latest_version":  "2.9.10",
+    "published":  "2026-11-22",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.9.10/Jamily-Reunion-2.9.10-Setup.exe",
+    "sha256":  "c0eb8dbbf2d81d758695da8e7d33a8acb0c33102350609d98b3d6c08f498d909",
     "notes":  [
-                  "Build your own chat overlays in Settings -\u003e Stream overlays, with a live preview, a green dot for overlays open in OBS and a test message. Plus a new square Top 10 leaderboard overlay.",
-                  "Raid Back: turn on Raid in Currently LIVE and the people who raided you move to the top.",
-                  "TikTok viewer count next to Twitch\u0027s (right-click it to combine them), and a Following tab with everyone you follow who\u0027s live.",
-                  "Reunion\u0027s chat says who removed a message or person. Click Reauthorize Twitch once (Settings -\u003e Connections) to turn it on.",
-                  "Better chat: Twitch name colours, tidier grouped messages, TikTok @usernames and chat history. Settings has a sidebar and search."
+                  "New Stats page (the chart button at the top): your stats for any range with up / down ticks against the period before, viewers per stream, who raided you and who you still owe a raid, games, top supporters and best days and times.",
+                  "A new look: a brand-new Reunion app icon and logo (the J with a chat bubble and sparkle) on your desktop, taskbar, splash screen, top bar and recap graphics.",
+                  "Post Stream Stats shows a green up or red down tick after each number compared with your usual (the average of your last 5 streams), like Twitch\u0027s stream summary.",
+                  "One Layout button at the top holds Swap sides, Zoom, Show chat and Show toolbar; Pause layout moved next to Sort in Chatters.",
+                  "Twitch cheers show their icon: Cheer500 in Reunion\u0027s chat and your OBS chat overlay is the cheer picture and amount, like on Twitch.",
+                  "TikTok, YouTube and Kick chatters now earn the flame streak badge, TikTok mods and subscribers get badges, and platform marks are now plain icons the height of the name.",
+                  "TikTok followers now get the New Follow badge during your stream and Recent Follow afterwards, just like Twitch followers, and they count in New followers.",
+                  "Tidier Chat settings in four sections, with a new Platform badges switch to show or hide the Twitch, TikTok, YouTube and Kick marks.",
+                  "Lighter on your PC: Reunion does far less work in the background while you\u0027re live, and chat emotes are a little smaller, the same size as in Twitch\u0027s own chat.",
+                  "OBS docks have their own Settings section with Copy buttons: Full Reunion app, Only Chat Panel, Only Reunion Panel and Ad Manager (the Activity dock is gone).",
+                  "Fixes: the toolbar no longer opens fully expanded; Stream Summary opens and closes smoothly; Chat settings closes without a glitchy flash; Reunion reopens itself if its window closes on its own; Peak and Average viewers show each platform\u0027s number with its mark; linked TikTok, YouTube and Kick accounts show their photo in chat; pinned Lurkers keeps the bot count beside its icon."
               ]
 }
