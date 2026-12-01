@@ -1,15 +1,16 @@
 {
-    "schema":  1,
-    "app":  "jamily-reunion",
-    "channel":  "beta",
-    "platform":  "windows",
-    "latest_version":  "2.10.0",
-    "published":  "2026-11-29",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.0/Jamily-Reunion-2.10.0-Setup.exe",
-    "sha256":  "3613a82bb006f5c319068939d0f963a27f9e59824a3e29d6ca14ddfa234c8f9b",
-    "notes":  [
-                  "The Jamily Reunion Bot: @JamilyReunion answers !score, !top and !link and posts the ad break message. Turn it on once: Settings -\u003e Connections -\u003e Jamily Reunion Bot -\u003e Enable (don\u0027t make it a mod).",
-                  "Post your leaderboard recap to Discord after every stream: Settings -\u003e Connections -\u003e Discord -\u003e Connect Discord, then pick your server and channel.",
-                  "Discord posts use your Discord name and picture; Test posts one right away."
-              ]
+  "schema": 1,
+  "app": "jamily-reunion",
+  "channel": "beta",
+  "platform": "windows",
+  "latest_version": "2.10.1",
+  "published": "2026-12-01",
+  "notes_url": "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.1",
+  "download_url": "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.1/Jamily-Reunion-2.10.1-Setup.exe",
+  "sha256": "c67f18e3bbf502747303af55d8da59ddc98450567df826d3c4e6c3bede6c82fc",
+  "notes": [
+    "Type ! in chat to autocomplete configured and learned viewer commands; only real commands with bot replies are learned.",
+    "Customize recap graphics with patterns, 90% see-through stat cards, drop-shadow text, and a per-stream reset countdown.",
+    "Post the recap on screen to Discord with one button; manual stream and weekly posts and auto-post settings are in the pop-up."
+  ]
 }
