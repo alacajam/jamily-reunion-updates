@@ -3,14 +3,14 @@
   "app": "jamily-reunion",
   "channel": "beta",
   "platform": "windows",
-  "latest_version": "2.10.1",
-  "published": "2026-12-01",
-  "notes_url": "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.1",
-  "download_url": "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.1/Jamily-Reunion-2.10.1-Setup.exe",
-  "sha256": "c67f18e3bbf502747303af55d8da59ddc98450567df826d3c4e6c3bede6c82fc",
+  "latest_version": "2.10.2",
+  "published": "2026-12-02",
+  "notes_url": "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.2",
+  "download_url": "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.2/Jamily-Reunion-2.10.2-Setup.exe",
+  "sha256": "578122a7824fed8d2b523e55d906c59eceb58e668b2ddd08d365998285b75df3",
   "notes": [
-    "Type ! in chat to autocomplete configured and learned viewer commands; only real commands with bot replies are learned.",
-    "Customize recap graphics with patterns, 90% see-through stat cards, drop-shadow text, and a per-stream reset countdown.",
-    "Post the recap on screen to Discord with one button; manual stream and weekly posts and auto-post settings are in the pop-up."
+    "Twitch clip links show titles and thumbnails. Shoutout receipts show game details, and raiders get priority in the shoutout queue.",
+    "Recap and leaderboard controls fit better in narrow windows. Discord sharing puts the channel, schedule, captions, and manual posting controls together.",
+    "Includes v2.10.1 command suggestions, recap patterns, and the per-stream reset countdown."
   ]
 }
