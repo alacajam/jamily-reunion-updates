@@ -1,16 +1,19 @@
 {
-  "schema": 1,
-  "app": "jamily-reunion",
-  "channel": "beta",
-  "platform": "windows",
-  "latest_version": "2.10.2",
-  "published": "2026-12-02",
-  "notes_url": "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.2",
-  "download_url": "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.2/Jamily-Reunion-2.10.2-Setup.exe",
-  "sha256": "578122a7824fed8d2b523e55d906c59eceb58e668b2ddd08d365998285b75df3",
-  "notes": [
-    "Twitch clip links show titles and thumbnails. Shoutout receipts show game details, and raiders get priority in the shoutout queue.",
-    "Recap and leaderboard controls fit better in narrow windows. Discord sharing puts the channel, schedule, captions, and manual posting controls together.",
-    "Includes v2.10.1 command suggestions, recap patterns, and the per-stream reset countdown."
-  ]
+    "schema":  1,
+    "app":  "jamily-reunion",
+    "channel":  "beta",
+    "platform":  "windows",
+    "latest_version":  "2.10.3",
+    "published":  "2026-12-03",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.3",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.3/Jamily-Reunion-2.10.3-Setup.exe",
+    "sha256":  "04023f623f3dbee5fb150201d8292c3cd5441098fa52b8be8837a1c7483fe818",
+    "notes":  [
+                  "Subs paid months in advance now show it in the activity feed, and TTS says it (\"3 months in advance\").",
+                  "Shoutout receipts in chat say what they are Streaming right now, or what they Streamed last and when.",
+                  "Smoother start-up: Reunion loads behind the start-up screen and fades in after a second.",
+                  "Streak alerts wait until the person actually chats, so TTS no longer reads streaks for lurkers.",
+                  "Post to Discord posts the recap you are looking at and cannot double-post.",
+                  "The Leaderboard Week picker and Post Stream Stats fit better in narrow windows."
+              ]
 }
