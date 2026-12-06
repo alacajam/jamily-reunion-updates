@@ -3,17 +3,16 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.3",
-    "published":  "2026-12-03",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.3",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.3/Jamily-Reunion-2.10.3-Setup.exe",
-    "sha256":  "04023f623f3dbee5fb150201d8292c3cd5441098fa52b8be8837a1c7483fe818",
+    "latest_version":  "2.10.4",
+    "published":  "2026-12-05",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.4",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.4/Jamily-Reunion-2.10.4-Setup.exe",
+    "sha256":  "8f1363bf7b06d2a730d62d02c865f6f6a82c4482df4d31234151ba3ee9049584",
     "notes":  [
-                  "Subs paid months in advance now show it in the activity feed, and TTS says it (\"3 months in advance\").",
-                  "Shoutout receipts in chat say what they are Streaming right now, or what they Streamed last and when.",
-                  "Smoother start-up: Reunion loads behind the start-up screen and fades in after a second.",
-                  "Streak alerts wait until the person actually chats, so TTS no longer reads streaks for lurkers.",
-                  "Post to Discord posts the recap you are looking at and cannot double-post.",
-                  "The Leaderboard Week picker and Post Stream Stats fit better in narrow windows."
+                  "New Clips page (button next to Stats): watch clips vertical first, flip with the arrow keys, star and download them.",
+                  "Clips overlay for OBS (Settings \u003e Stream overlays): all clips or just favorites, newest first or random.",
+                  "Clips earn Community Points: 15 Supporting points to whoever clips your stream, and a thank-you in chat.",
+                  "New window look: one bar across the top, with minimize, maximize and close at the top right.",
+                  "After the leaderboard resets, Reunion offers to post last week\u0027s recap to your Discord."
               ]
 }
