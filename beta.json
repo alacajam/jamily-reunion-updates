@@ -3,16 +3,20 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.4",
-    "published":  "2026-12-05",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.4",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.4/Jamily-Reunion-2.10.4-Setup.exe",
-    "sha256":  "8f1363bf7b06d2a730d62d02c865f6f6a82c4482df4d31234151ba3ee9049584",
+    "latest_version":  "2.10.5",
+    "published":  "2026-12-06",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.5",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.5/Jamily-Reunion-2.10.5-Setup.exe",
+    "sha256":  "74245b64c5bc025046cc9be437989a6155f963d461d1a6213a9ccce326c0d243",
     "notes":  [
-                  "New Clips page (button next to Stats): watch clips vertical first, flip with the arrow keys, star and download them.",
-                  "Clips overlay for OBS (Settings \u003e Stream overlays): all clips or just favorites, newest first or random.",
-                  "Clips earn Community Points: 15 Supporting points to whoever clips your stream, and a thank-you in chat.",
-                  "New window look: one bar across the top, with minimize, maximize and close at the top right.",
-                  "After the leaderboard resets, Reunion offers to post last week\u0027s recap to your Discord."
+                  "Community Points in Jamily Flame: while Reunion is open, viewers watching you in Flame see their weekly rank, points and your top 10. Reunion shares this week\u0027s leaderboard (Twitch names and points) with the Jamily Reunion server; !opt-out removes a viewer.",
+                  "Flame badge: viewers who use Jamily Flame get a small flame by their name in Live Chat and the OBS chat overlay.",
+                  "Clips on your viewer chart: Post Stream Stats now marks when clips were made. Hover one for the details.",
+                  "Edit the Discord message (or the picture) before posting the weekly recap.",
+                  "Shoutout buttons turn gray once that streamer has had a shoutout this stream.",
+                  "Top-bar buttons no longer move when you swap sides.",
+                  "The splash screen links to Jamily Flame, a two-stream Twitch viewer.",
+                  "New followers that Twitch\u0027s alerts miss now show up within about 2 minutes, in the feed and read out by TTS.",
+                  "Shoutout lines in chat no longer switch to showing your own name."
               ]
 }
