@@ -3,20 +3,16 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.5",
-    "published":  "2026-12-06",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.5",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.5/Jamily-Reunion-2.10.5-Setup.exe",
-    "sha256":  "74245b64c5bc025046cc9be437989a6155f963d461d1a6213a9ccce326c0d243",
+    "latest_version":  "2.10.6",
+    "published":  "2026-12-07",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.6",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.6/Jamily-Reunion-2.10.6-Setup.exe",
+    "sha256":  "49bc70dc06cadb163075d06d59cfbaf5503ae65f722c6ad518281c964624874a",
     "notes":  [
-                  "Community Points in Jamily Flame: while Reunion is open, viewers watching you in Flame see their weekly rank, points and your top 10. Reunion shares this week\u0027s leaderboard (Twitch names and points) with the Jamily Reunion server; !opt-out removes a viewer.",
-                  "Flame badge: viewers who use Jamily Flame get a small flame by their name in Live Chat and the OBS chat overlay.",
-                  "Clips on your viewer chart: Post Stream Stats now marks when clips were made. Hover one for the details.",
-                  "Edit the Discord message (or the picture) before posting the weekly recap.",
-                  "Shoutout buttons turn gray once that streamer has had a shoutout this stream.",
-                  "Top-bar buttons no longer move when you swap sides.",
-                  "The splash screen links to Jamily Flame, a two-stream Twitch viewer.",
-                  "New followers that Twitch\u0027s alerts miss now show up within about 2 minutes, in the feed and read out by TTS.",
-                  "Shoutout lines in chat no longer switch to showing your own name."
+                  "The Activity Feed stays on the Reunion panel while live or offline, with its own visibility switch.",
+                  "The Live Stat Dock hides when you go offline. Use Show dock while live in Customize to hide it during streams.",
+                  "Fixed a startup error that could hide both sections if the Activity Feed was left expanded.",
+                  "Stream streaks and their Community Points bonus require five minutes of observed attendance per stream.",
+                  "Topic Suggestions is now called Topics."
               ]
 }
