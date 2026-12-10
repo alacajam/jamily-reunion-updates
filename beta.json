@@ -3,16 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.6",
-    "published":  "2026-12-07",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.6",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.6/Jamily-Reunion-2.10.6-Setup.exe",
-    "sha256":  "49bc70dc06cadb163075d06d59cfbaf5503ae65f722c6ad518281c964624874a",
+    "latest_version":  "2.10.7",
+    "published":  "2026-12-10",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.7",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.7/Jamily-Reunion-2.10.7-Setup.exe",
+    "sha256":  "5bc4c311cc46db3a895a202d5c6eba81c41e89ae7a3337ec5e11c827fed4fc28",
     "notes":  [
-                  "The Activity Feed stays on the Reunion panel while live or offline, with its own visibility switch.",
-                  "The Live Stat Dock hides when you go offline. Use Show dock while live in Customize to hide it during streams.",
-                  "Fixed a startup error that could hide both sections if the Activity Feed was left expanded.",
-                  "Stream streaks and their Community Points bonus require five minutes of observed attendance per stream.",
-                  "Topic Suggestions is now called Topics."
+                  "Community Credits uses your saved community name and has a compact toolbar, photos, platform badges, editable sections and speed, and a stable OBS link.",
+                  "Text to speech adds a speed slider with optional pitch preservation, a streamer pronunciation test, and !sayname for viewers to set their own pronunciation.",
+                  "Optional Twitch command !flame introduces Jamily Flame and links to #jamily-apps in The Jamily.",
+                  "Received Twitch shoutouts show how many viewers were watching the sender\u0027s stream.",
+                  "Your outgoing Twitch messages appear as soon as you press Send and stay as one message when Twitch confirms.",
+                  "TikTok chat and join notices can show display names, @usernames, or both. Find TikTok names under Chat settings \u003e Names and badges."
               ]
 }
