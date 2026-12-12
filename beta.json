@@ -3,17 +3,16 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.7",
-    "published":  "2026-12-10",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.7",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.7/Jamily-Reunion-2.10.7-Setup.exe",
-    "sha256":  "5bc4c311cc46db3a895a202d5c6eba81c41e89ae7a3337ec5e11c827fed4fc28",
+    "latest_version":  "2.10.8",
+    "published":  "2026-12-11",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.8",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.8/Jamily-Reunion-2.10.8-Setup.exe",
+    "sha256":  "d06e29e2ad48f2b75ad8c6ffb48c8d3f7e4633597e2e7f1bd7413fbee8ec81a6",
     "notes":  [
-                  "Community Credits uses your saved community name and has a compact toolbar, photos, platform badges, editable sections and speed, and a stable OBS link.",
-                  "Text to speech adds a speed slider with optional pitch preservation, a streamer pronunciation test, and !sayname for viewers to set their own pronunciation.",
-                  "Optional Twitch command !flame introduces Jamily Flame and links to #jamily-apps in The Jamily.",
-                  "Received Twitch shoutouts show how many viewers were watching the sender\u0027s stream.",
-                  "Your outgoing Twitch messages appear as soon as you press Send and stay as one message when Twitch confirms.",
-                  "TikTok chat and join notices can show display names, @usernames, or both. Find TikTok names under Chat settings \u003e Names and badges."
+                  "New Overlay Manager in Settings → Stream overlays: every overlay in one list. + New overlay makes a chat, clips or community credits overlay, each with its own settings and an OBS link that never changes. Copy link, Edit, Duplicate and Delete on every row. Your older overlay links keep working: Reunion lists the ones OBS opens, marked Needs new link. Edit one, then put its new link in OBS.",
+                  "Credits overlays roll on their own whenever the OBS source becomes active, and Loop keeps them going until the source is hidden. Save a change in Edit and the open OBS source updates. Names show platform icons, First-Time Chatters means people Twitch marks as chatting in your channel for the very first time, and it\u0027s always your current stream.",
+                  "New credits section, Points Earned (this stream): this stream\u0027s top 10 community points. Tick it in Sections and order, and optionally pause on it for 3, 5 or 8 seconds (Off by default).",
+                  "New startup screen: Reunion opens in its own small window with a loading bar that shows what it\u0027s doing, then the app appears, ready to use.",
+                  "Spotify song and album links in chat show the song, the artist and a Spotify logo, and links in chat are clickable and open in your browser."
               ]
 }
