@@ -3,16 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.8",
-    "published":  "2026-12-11",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.8",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.8/Jamily-Reunion-2.10.8-Setup.exe",
-    "sha256":  "d06e29e2ad48f2b75ad8c6ffb48c8d3f7e4633597e2e7f1bd7413fbee8ec81a6",
+    "latest_version":  "2.10.9",
+    "published":  "2026-12-16",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.9",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.9/Jamily-Reunion-2.10.9-Setup.exe",
+    "sha256":  "f56651977f1feda4e98b71bf12a1a7892ef6b154186e428607e14842abebdae3",
     "notes":  [
-                  "New Overlay Manager in Settings → Stream overlays: every overlay in one list. + New overlay makes a chat, clips or community credits overlay, each with its own settings and an OBS link that never changes. Copy link, Edit, Duplicate and Delete on every row. Your older overlay links keep working: Reunion lists the ones OBS opens, marked Needs new link. Edit one, then put its new link in OBS.",
-                  "Credits overlays roll on their own whenever the OBS source becomes active, and Loop keeps them going until the source is hidden. Save a change in Edit and the open OBS source updates. Names show platform icons, First-Time Chatters means people Twitch marks as chatting in your channel for the very first time, and it\u0027s always your current stream.",
-                  "New credits section, Points Earned (this stream): this stream\u0027s top 10 community points. Tick it in Sections and order, and optionally pause on it for 3, 5 or 8 seconds (Off by default).",
-                  "New startup screen: Reunion opens in its own small window with a loading bar that shows what it\u0027s doing, then the app appears, ready to use.",
-                  "Spotify song and album links in chat show the song, the artist and a Spotify logo, and links in chat are clickable and open in your browser."
+                  "If you connected Discord on an earlier version, automatic weekly posting may be turned on. You can check or change it under Settings → Leaderboard → Post to Discord.",
+                  "New go-live post for Discord: when you go live, Reunion asks if you want to post it, with your title, category, link and a preview. You can tag one role, or tick Post automatically to have it post by itself every time.",
+                  "New Chat sounds in chat settings: First chat chime plays the first time each person chats, and Message Ding plays for new messages. They have test buttons and their own volume, and work with text to speech off.",
+                  "Subscriber badges now show your channel’s own badge art, in the activity feed too. Hover over one to see how many months they’ve subscribed, when Twitch provides it.",
+                  "Reunion now recovers if it opens to a blank window: it tries again by itself, then shows a Try again button.",
+                  "Reunion refreshes faster and uses less of your PC. Settings → Performance has new options, including still emotes."
               ]
 }
