@@ -3,17 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.10.9",
-    "published":  "2026-12-16",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.10.9",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.10.9/Jamily-Reunion-2.10.9-Setup.exe",
-    "sha256":  "f56651977f1feda4e98b71bf12a1a7892ef6b154186e428607e14842abebdae3",
+    "latest_version":  "2.11.0",
+    "published":  "2026-12-19",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.11.0",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.11.0/Jamily-Reunion-2.11.0-Setup.exe",
+    "sha256":  "b390ffc094012b024559560100162d4d3a1f08d67eb4c9ed1aef774e5a5ff173",
     "notes":  [
-                  "If you connected Discord on an earlier version, automatic weekly posting may be turned on. You can check or change it under Settings → Leaderboard → Post to Discord.",
-                  "New go-live post for Discord: when you go live, Reunion asks if you want to post it, with your title, category, link and a preview. You can tag one role, or tick Post automatically to have it post by itself every time.",
-                  "New Chat sounds in chat settings: First chat chime plays the first time each person chats, and Message Ding plays for new messages. They have test buttons and their own volume, and work with text to speech off.",
-                  "Subscriber badges now show your channel’s own badge art, in the activity feed too. Hover over one to see how many months they’ve subscribed, when Twitch provides it.",
-                  "Reunion now recovers if it opens to a blank window: it tries again by itself, then shows a Try again button.",
-                  "Reunion refreshes faster and uses less of your PC. Settings → Performance has new options, including still emotes."
+                  "Pick from six new themes and four styles in Settings → Appearance, or save your own look.",
+                  "Watch clips beside your stats without leaving chat. Switch between vertical and horizontal views, save favorites or download a clip.",
+                  "Post your go-live message to Discord in one click, or preview and edit it first.",
+                  "Let the Jamily Reunion Bot answer !score and !weekly from its own account. Turn it on in Settings → Connections.",
+                  "Right-click a message to reply, copy, pin or delete it. Type @ in Twitch chat to pick a recent chatter.",
+                  "Choose Guitar or Arcade for each chatter’s first message of the stream in Chat settings → Chat sounds. Guitar is the default."
               ]
 }
