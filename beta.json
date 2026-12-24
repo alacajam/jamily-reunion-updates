@@ -3,17 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.11.0",
-    "published":  "2026-12-19",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.11.0",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.11.0/Jamily-Reunion-2.11.0-Setup.exe",
-    "sha256":  "b390ffc094012b024559560100162d4d3a1f08d67eb4c9ed1aef774e5a5ff173",
+    "latest_version":  "2.11.1",
+    "published":  "2026-12-23",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.11.1",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.11.1/Jamily-Reunion-2.11.1-Setup.exe",
+    "sha256":  "23bd2e056221c30e191b7dc3796500b40c6821aadd5fda6535894cdc7065e5fc",
     "notes":  [
-                  "Pick from six new themes and four styles in Settings → Appearance, or save your own look.",
-                  "Watch clips beside your stats without leaving chat. Switch between vertical and horizontal views, save favorites or download a clip.",
-                  "Post your go-live message to Discord in one click, or preview and edit it first.",
-                  "Let the Jamily Reunion Bot answer !score and !weekly from its own account. Turn it on in Settings → Connections.",
-                  "Right-click a message to reply, copy, pin or delete it. Type @ in Twitch chat to pick a recent chatter.",
-                  "Choose Guitar or Arcade for each chatter’s first message of the stream in Chat settings → Chat sounds. Guitar is the default."
+                  "Reunion no longer asks you to post a weekly recap you already posted to Discord.",
+                  "Every watch streak shared in chat now counts, whatever the number, and text to speech reads it out.",
+                  "Your Discord go-live post now starts with your stream title in bold.",
+                  "Resubs move a viewer to the top of Chatters and count as active. A message typed with a sub counts as a chat message.",
+                  "Resubs no longer say “in advance”, because Twitch only shares the length of the plan.",
+                  "Long names and events in the Activity Feed wrap instead of getting cut off."
               ]
 }
