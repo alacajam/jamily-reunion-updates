@@ -3,17 +3,16 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "3.0.0",
+    "latest_version":  "3.0.1",
     "published":  "2026-12-29",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.0",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.0/Jamily-Reunion-3.0.0-Setup.exe",
-    "sha256":  "c8c9229fb7936ec8c3cb11cfed9885144c004aaa2c911e9077905e34f7db5c8f",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.1",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.1/Jamily-Reunion-3.0.1-Setup.exe",
+    "sha256":  "bf2467e3b8b4b9e3a82788acab5ca3ec33133914eda2c7eee3f220fdec142dcd",
     "notes":  [
-                  "Reunion is out of beta and in early access. It\u0027s rebuilt from the ground up, uses much less memory, and you can share it with anyone.",
-                  "Your viewers, notes, settings, points and sign-ins come over by themselves, and your OBS overlay links stay the same. Don\u0027t update while you\u0027re live.",
-                  "Review Stream: after a stream, get an AI summary of who chatted, what to remember and what to ask next time. Reunion asks before anything is sent.",
-                  "New Plan page, Jamily Plan: plan your week once and save it for Discord, your socials and OBS.",
-                  "New header with named buttons, one Activity Feed with streaks and birthdays, and new viewer cards with tabs.",
-                  "You can go back to 2.x from the Start menu if you need to."
+                  "Fixed: the Top 10 leaderboard in OBS could be blank when someone in it had a profile photo. Your OBS link stays the same.",
+                  "Fixed: in very busy chat, Reunion could stay open when you quit or updated. Now it saves everything and closes.",
+                  "Leaderboard recap pictures start with the Chakra Petch font. You can still pick your own.",
+                  "If Setup says Reunion did not close, right-click its icon near your clock, choose Quit, then try again. Don\u0027t update while you\u0027re live.",
+                  "Coming from 2.x? This is the all-new Reunion 3.0. Your viewers, notes, points, settings and sign-ins come over by themselves."
               ]
 }
