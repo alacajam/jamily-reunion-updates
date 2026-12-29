@@ -3,17 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "2.11.1",
-    "published":  "2026-12-23",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v2.11.1",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v2.11.1/Jamily-Reunion-2.11.1-Setup.exe",
-    "sha256":  "23bd2e056221c30e191b7dc3796500b40c6821aadd5fda6535894cdc7065e5fc",
+    "latest_version":  "3.0.0",
+    "published":  "2026-12-29",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.0",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.0/Jamily-Reunion-3.0.0-Setup.exe",
+    "sha256":  "c8c9229fb7936ec8c3cb11cfed9885144c004aaa2c911e9077905e34f7db5c8f",
     "notes":  [
-                  "Reunion no longer asks you to post a weekly recap you already posted to Discord.",
-                  "Every watch streak shared in chat now counts, whatever the number, and text to speech reads it out.",
-                  "Your Discord go-live post now starts with your stream title in bold.",
-                  "Resubs move a viewer to the top of Chatters and count as active. A message typed with a sub counts as a chat message.",
-                  "Resubs no longer say “in advance”, because Twitch only shares the length of the plan.",
-                  "Long names and events in the Activity Feed wrap instead of getting cut off."
+                  "Reunion is out of beta and in early access. It\u0027s rebuilt from the ground up, uses much less memory, and you can share it with anyone.",
+                  "Your viewers, notes, settings, points and sign-ins come over by themselves, and your OBS overlay links stay the same. Don\u0027t update while you\u0027re live.",
+                  "Review Stream: after a stream, get an AI summary of who chatted, what to remember and what to ask next time. Reunion asks before anything is sent.",
+                  "New Plan page, Jamily Plan: plan your week once and save it for Discord, your socials and OBS.",
+                  "New header with named buttons, one Activity Feed with streaks and birthdays, and new viewer cards with tabs.",
+                  "You can go back to 2.x from the Start menu if you need to."
               ]
 }
