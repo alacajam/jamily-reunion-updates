@@ -3,16 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "3.0.1",
-    "published":  "2026-12-29",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.1",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.1/Jamily-Reunion-3.0.1-Setup.exe",
-    "sha256":  "bf2467e3b8b4b9e3a82788acab5ca3ec33133914eda2c7eee3f220fdec142dcd",
+    "latest_version":  "3.0.2",
+    "published":  "2026-12-30",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.2",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.2/Jamily-Reunion-3.0.2-Setup.exe",
+    "sha256":  "68234a257c21f40dc850e218fc76df001edadf50679794ecb171895896cb940d",
     "notes":  [
-                  "Fixed: the Top 10 leaderboard in OBS could be blank when someone in it had a profile photo. Your OBS link stays the same.",
-                  "Fixed: in very busy chat, Reunion could stay open when you quit or updated. Now it saves everything and closes.",
-                  "Leaderboard recap pictures start with the Chakra Petch font. You can still pick your own.",
-                  "If Setup says Reunion did not close, right-click its icon near your clock, choose Quit, then try again. Don\u0027t update while you\u0027re live.",
-                  "Coming from 2.x? This is the all-new Reunion 3.0. Your viewers, notes, points, settings and sign-ins come over by themselves."
+                  "Ready-made stream overlays: chat, clips, credits, the Top 10 and the ticker bar. Copy a link in Settings → Stream overlays and paste it into OBS.",
+                  "Every overlay can have its own theme. If yours matched the app before, pick Follow Appearance on each one to match again.",
+                  "When someone chats, their card slides to the top with a glow: green for their first time ever in your chat, purple for everyone else.",
+                  "Auto shoutouts only go to streamers who follow you, and you can see who gave each shoutout.",
+                  "Fixed: the First Time Chatter label works again, and quiet TikTok, YouTube and Kick chatters move to Recently Left.",
+                  "Don\u0027t update while you\u0027re live. Your OBS links stay the same. Coming from 2.x? Your viewers, notes, points, settings and sign-ins come over by themselves."
               ]
 }
