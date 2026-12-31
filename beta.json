@@ -3,17 +3,17 @@
     "app":  "jamily-reunion",
     "channel":  "beta",
     "platform":  "windows",
-    "latest_version":  "3.0.2",
-    "published":  "2026-12-30",
-    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.2",
-    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.2/Jamily-Reunion-3.0.2-Setup.exe",
-    "sha256":  "68234a257c21f40dc850e218fc76df001edadf50679794ecb171895896cb940d",
+    "latest_version":  "3.0.3",
+    "published":  "2026-12-31",
+    "notes_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/tag/v3.0.3",
+    "download_url":  "https://github.com/alacajam/jamily-reunion-updates/releases/download/v3.0.3/Jamily-Reunion-3.0.3-Setup.exe",
+    "sha256":  "e7ef3a77b095778cbe7068e5199080e89c9a91d6bc729c7963c6c162105fccfe",
     "notes":  [
-                  "Ready-made stream overlays: chat, clips, credits, the Top 10 and the ticker bar. Copy a link in Settings → Stream overlays and paste it into OBS.",
-                  "Every overlay can have its own theme. If yours matched the app before, pick Follow Appearance on each one to match again.",
-                  "When someone chats, their card slides to the top with a glow: green for their first time ever in your chat, purple for everyone else.",
-                  "Auto shoutouts only go to streamers who follow you, and you can see who gave each shoutout.",
-                  "Fixed: the First Time Chatter label works again, and quiet TikTok, YouTube and Kick chatters move to Recently Left.",
-                  "Don\u0027t update while you\u0027re live. Your OBS links stay the same. Coming from 2.x? Your viewers, notes, points, settings and sign-ins come over by themselves."
+                  "Make your Discord go-live post your own: pick the title, message, link, ping and stream card, and see the post before it goes out. Find it in Settings → Discord.",
+                  "Name your Discord channels once, and the name shows for go-live posts, leaderboard recaps and Plan.",
+                  "A new Review Stream window lets you pick the exact tags to save, and Stream Summary keeps everything about a person under their name.",
+                  "A shorter Stats page, and New Session clears your stats and summary right away.",
+                  "Fixed: scrolling up in chat no longer pulls you back down, and Quick Actions no longer cuts off the bottom of the buttons.",
+                  "Don\u0027t update while you\u0027re live. If you use Discord with Reunion, type your channel\u0027s name in Settings → Discord after the update."
               ]
 }
